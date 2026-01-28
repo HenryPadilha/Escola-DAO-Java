@@ -26,24 +26,24 @@ O sistema permite cadastrar alunos e listar alunos armazenando em um banco de da
 # Descrição das Camadas 💻
 - Main (app)
 
-  responsável por:
+responsável por:
 
-- Interagir com o usuário via console
+ Interagir com o usuário via console
 
-- Receber dados
+ Receber dados
 
-- Chamar o DAO para salvar e listar alunos
+ Chamar o DAO para salvar e listar alunos
 
-- Não contém SQL, apenas regras de fluxo de aplicação
+ Não contém SQL, apenas regras de fluxo de aplicação
 
-  Aluno (model)
+ - Aluno (model)
 
-- Representa a tabela alunos do banco de dados.
+ Representa a tabela alunos do banco de dados.
 
-  Contém:
+- Contém:
 
-- Atributos (id, nome)
+ Atributos (id, nome)
 
-- Construtores
+ Construtores
 
-- Getters e Setters
+ Getters e Setters
